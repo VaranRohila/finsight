@@ -1,0 +1,10 @@
+
+langchain
+langchain-openai
+pandas
+matplotlib
+yfinance
+streamlit
+python-dotenv
+openai
+pydantic
